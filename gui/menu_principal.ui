@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* General */
+QWidget {
+    background-color: #F5F9F6;
+    font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+    font-size: 8pt;
+    color: #2E3D2F;
+}
+
+/* Ventana principal */
+QMainWindow {
+    background-color: #F5F9F6;
+}
+
+/* Menú */
+QMenuBar {
+    background-color: #E3EFE6;
+    color: #2E3D2F;
+    border-bottom: 1px solid #C8DCCB;
+}
+
+QMenuBar::item {
+    background: transparent;
+    padding: 4px 10px;
+}
+
+QMenuBar::item:selected {
+    background-color: #CDE5D3;
+    border-radius: 4px;
+}
+
+/* Menús desplegables */
+QMenu {
+    background-color: #FFFFFF;
+    border: 1px solid #C8DCCB;
+}
+
+QMenu::item {
+    padding: 5px 20px;
+}
+
+QMenu::item:selected {
+    background-color: #CDE5D3;
+}
+
+/* Botones */
+QPushButton {
+    background-color: #A8D5BA;
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    color: #1F2D20;
+}
+
+QPushButton:hover {
+    background-color: #95C9A9;
+}
+
+QPushButton:pressed {
+    background-color: #7FBF95;
+}
+
+/* Labels */
+QLabel {
+    color: #2E3D2F;
+}
+
+/* Inputs */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #C8DCCB;
+    border-radius: 5px;
+    padding: 4px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #7FBF95;
+    background-color: #F9FFFA;
+}
+
+/* Bordes sutiles para contenedores */
+QGroupBox {
+    border: 1px solid #D6E6D9;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 3px;
+    color: #4A6B50;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuEjercicios">
+    <property name="title">
+     <string>Ejercicios</string>
+    </property>
+    <addaction name="separator"/>
+    <addaction name="actionCalculadora"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuEjercicios"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionCalculadora">
+   <property name="text">
+    <string>Calculadora</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
